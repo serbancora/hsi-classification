@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (DO NOT PUSH)
+train/
+test/
+labels.csv
+
+# Large model files
+*.pth
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
